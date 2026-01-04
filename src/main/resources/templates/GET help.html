@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="footer.css">
+	<link rel="stylesheet" href="log.css">
+    <title>Help & Support | Charity Connect</title>
+    
+   
+    <style>
+        /* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+
+
+
+
+
+.imglogo{
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    margin-left: 15px;
+    margin-top: 8px;
+}
+
+
+
+
+.navbar{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   /* background-color: #333; */
+   /* padding: 1rem; */
+   width: 100%;
+}
+
+
+
+
+.div1{
+    display: flex;
+    list-style: none;
+    
+
+}
+
+
+
+
+
+.subdiv1{
+    justify-content: space-between;
+   
+   
+}
+
+
+.anchor{
+    text-decoration: none;
+   margin-left: 30px;
+   color: black;
+   /* background-color: green; */
+   width: 90%;
+   padding: 10px ;
+   font-size: 16px;
+   
+}
+
+.div1 .subdiv1 .anchor:hover{
+    background-color: #1ea159;
+    color: white; /* Change this to your desired text color on hover */
+    border-radius: 10px;
+   
+
+}
+
+
+
+
+
+        
+.headerheader{
+    background-color: white;
+    width: 100%;
+    height: 60px;
+    position:sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  /* background-color: var(--white); */
+  display: flex;
+  padding-top: 0rem;
+  padding-bottom: 0rem;
+  box-shadow: var(--box-shadow);
+  align-items: center;
+  justify-content: space-between;
+  margin-top: -25px;
+  border-radius: 5px;
+}
+
+
+
+.imglogo{
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    margin-left: 15px;
+    margin-top: 8px;
+}
+
+
+
+
+.navbar{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   /* background-color: #333; */
+   /* padding: 1rem; */
+   width: 100%;
+}
+
+
+
+
+.div1{
+    display: flex;
+    list-style: none;
+    
+
+}
+
+
+
+
+
+.subdiv1{
+    justify-content: space-between;
+   
+   
+}
+
+
+.anchor{
+    text-decoration: none;
+   margin-left: 30px;
+   color: black;
+   /* background-color: green; */
+   width: 90%;
+   padding: 10px ;
+   font-size: 16px;
+   
+}
+
+.div1 .subdiv1 .anchor:hover{
+    background-color: #1ea159;
+    color: white; /* Change this to your desired text color on hover */
+    border-radius: 10px;
+   
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Header Styles */
+header {
+    background-color: #2C3E50;
+    padding: 20px 0;
+    color: white;
+    margin-top: 37px;
+}
+
+header h1 {
+    font-size: 24px;
+    text-align: center;
+    
+}
+
+/* nav ul {
+    list-style: none;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    color: #E67E22;
+} */
+
+/* Main Section */
+main {
+    padding: 40px 0;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #5e8694;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Help Section */
+.help-sections {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.help-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.help-card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #2C3E50;
+}
+
+.help-card ul {
+    list-style: none;
+}
+
+.help-card ul li {
+    margin-bottom: 10px;
+}
+
+.help-card ul li a {
+    text-decoration: none;
+    color: #E67E22;
+    font-size: 16px;
+}
+
+.help-card ul li a:hover {
+    color: #2C3E50;
+}
+
+/* Contact Section */
+.contact-section {
+    background-color: #F1C40F;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.contact-section h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.contact-section p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.contact-section ul {
+    list-style: none;
+}
+
+.contact-section ul li {
+    margin-bottom: 10px;
+}
+
+.contact-section ul li a {
+    color: #2C3E50;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-section ul li a:hover {
+    color: #E67E22;
+}
+
+/* Footer Section */
+footer {
+    background-color: #2C3E50;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+    .help-sections {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .help-sections {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 18px;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .help-sections {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-section h3 {
+        font-size: 24px;
+    }
+}
+
+.gethelp{
+    width: 80%px;
+    height: 80%px;
+    margin-left: 70px;
+    border-radius: 20px;
+   
+}
+
+    </style>
+</head>
+<body>
+
+
+
+
+
+    
+
+    <section class="headerheader">
+
+        <div class="mainlogo">
+            <img class="imglogo" src="/images/mainlogocharity.webp">
+        </div>
+
+
+		<nav class="navbar">
+		       <div class="navbar1">
+		           <ul class="div1">
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/}">Home</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor"  th:href="@{/aboutus}">About us</a>
+		               </li>
+					   
+					   
+					   <li class="subdiv1">
+					   <a class="anchor" aria-current="page" id="loginBtn" th:href="@{/charitylogin}"  >Login</a>
+					   			                  </li>
+
+					   			                 <li class="subdiv1">
+					   			                    <a class="anchor"  id="registerBtn"  th:href="@{/charitysign}" >Sign Up</a>
+					   			                </li>
+
+					   
+					   
+					   
+					   
+					   
+					   
+					   
+		              
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/Give Help}">Give Help</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/GET help}">Get Help</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/post}">Post Archive</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/Instant Connect}">Instant Connect </a>
+		               </li>
+
+		           </ul>
+		       </div>
+		   </nav>
+
+
+
+    </section>
+      
+
+
+
+
+
+
+    <header>
+        <div class="container">
+            <h1>Charity Connect</h1>
+            <!-- <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Donate</a></li>
+                    <li><a href="#">Get Involved</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </nav> -->
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>Welcome to the Help Center</h2>
+                <p>We're here to assist you with any questions or issues you may have. Choose a topic below for more information.</p>
+            </div>
+        </section>
+
+        <section class="help-sections">
+            <div class="container">
+                <div class="help-card">
+                    <h3>Getting Started</h3>
+                    <ul>
+                        <li><a href="#">What is Charity Connect?</a></li>
+                        <li><a href="#">How do I create an account?</a></li>
+                        <li><a href="#">How do I find a charity to support?</a></li>
+                    </ul>
+                </div>
+                <div class="help-card">
+                    <h3>Donations & Fundraising</h3>
+                    <ul>
+                        <li><a href="#">How do I make a donation?</a></li>
+                        <li><a href="#">Can I donate monthly?</a></li>
+                        <li><a href="#">Are my donations tax-deductible?</a></li>
+                        <li><a href="#">How do I start a fundraising campaign?</a></li>
+                    </ul>
+                </div>
+                <div class="help-card">
+                    <h3>Volunteering & Involvement</h3>
+                    <ul>
+                        <li><a href="#">How can I become a volunteer?</a></li>
+                        <li><a href="#">What types of volunteer opportunities are available?</a></li>
+                        <li><a href="#">How do I track my volunteer hours?</a></li>
+                    </ul>
+                </div>
+                <div class="help-card">
+                    <h3>Technical Support</h3>
+                    <ul>
+                        <li><a href="#">I'm having trouble logging in.</a></li>
+                        <li><a href="#">How do I update my profile?</a></li>
+                        <li><a href="#">How do I change my communication preferences?</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="display: flex;">
+          <img    src="/images/get help .jpg"  alt="ABC" class="gethelp">
+            </div>
+        </section>
+
+        <!-- <section class="contact-section">
+            <div class="container">
+                <h3>Contact Us</h3>
+                <p>If you can’t find the answer you're looking for, please feel free to reach out to our support team.</p>
+                <ul>
+                    <li>Email: <a href="mailto:support@charityconnect.org">support@charityconnect.org</a></li>
+                    <li>Phone: <a href="tel:+18001234567">1-800-123-4567</a> (Mon-Fri, 9 AM - 5 PM EST)</li>
+                    <li>Live Chat: Click the chat icon in the bottom right corner for immediate assistance.</li>
+                </ul>
+            </div>
+        </section> -->
+    </main>
+	
+	
+	      
+
+
+    
+    <section class="footer" style="margin-top: 1600px;">
+        <div class="footer-row">
+          <div class="footer-col">6
+            <h4>Info</h4>
+            <ul class="links">
+              <li><a href="38.Airpods slider website/index.html">About Us</a></li>
+              <li><a href="login.html">Registration</a></li>
+              <li><a href="Give Help.html">Give Help</a></li>
+              <li><a href="GET help.html">Get Help</a></li>
+              <li><a href="post.html">Post Archive</a></li>
+              <li><a href="Instant Connect.html">Instant Connect</a></li>
+            </ul>
+          </div>
+  
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <ul class="links">
+              <li><a href="#">Free Designs</a></li>
+              <li><a href="#">Latest Designs</a></li>
+              <li><a href="#">Themes</a></li>
+              <li><a href="#">Popular Designs</a></li>
+              <li><a href="#">Art Skills</a></li>
+              <li><a href="#">New Uploads</a></li>
+            </ul>
+          </div>
+  
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <ul class="links">
+              <li><a href="#">Customer Agreement</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">GDPR</a></li>
+              <li><a href="#">Security</a></li>
+              <li><a href="#">Testimonials</a></li>
+              <li><a href="#">Media Kit</a></li>
+            </ul>
+          </div>
+  
+          <div class="footer-col">
+            <h4>Newsletter</h4>
+            <p>
+              Subscribe to our newsletter for a weekly dose
+              of news, updates, helpful tips, and
+              make Strong Connection with our group.
+            </p>
+            <form action="#">
+              <input type="text" placeholder="Your email" required>
+              <button type="submit">SUBSCRIBE</button>
+            </form>
+            <div class="icons">
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-twitter"></i>
+              <i class="fa-brands fa-linkedin"></i>
+              <i class="fa-brands fa-github"></i>
+            </div>
+          </div>
+        </div>
+      </section> 
+
+    <!-- <footer style="margin-top: 380px;">
+        <div class="container" >
+            <p>&copy; 2024 Charity Connect. All Rights Reserved.</p>
+        </div>
+    </footer> -->
+</body>
+
+
+<script>
+  // Get the modals
+var loginModal = document.getElementById("loginModal");
+var registerModal = document.getElementById("registerModal");
+
+// Get the buttons that open the modals
+var loginBtn = document.getElementById("loginBtn");
+var registerBtn = document.getElementById("registerBtn");
+var openRegisterModal = document.getElementById("openRegisterModal");
+var openLoginModal = document.getElementById("openLoginModal");
+
+// Get the <span> elements that close the modals
+var closeLogin = document.getElementById("closeRegister");
+var closeRegister = document.getElementById("closeLogin");
+
+// Open Login Modal
+loginBtn.onclick = function() {
+loginModal.style.display = "block";
+}
+
+// Open Register Modal
+registerBtn.onclick = function() {
+registerModal.style.display = "block";
+}
+
+// Open Register Modal from Login Modal
+openRegisterModal.onclick = function() {
+loginModal.style.display = "none";
+registerModal.style.display = "block";
+}
+
+// Open Login Modal from Register Modal
+openLoginModal.onclick = function() {
+registerModal.style.display = "none";
+loginModal.style.display = "block";
+}
+
+// Close Login Modal
+closeLogin.onclick = function() {
+loginModal.style.display = "none";
+}
+
+// Close Register Modal
+closeRegister.onclick = function() {
+registerModal.style.display = "none";
+}
+
+// Close the modal if the user clicks outside the modal
+window.onclick = function(event) {
+if (event.target == loginModal) {
+  loginModal.style.display = "none";
+} else if (event.target == registerModal) {
+  registerModal.style.display = "none";
+}
+}
+
+</script>
+
+</html>

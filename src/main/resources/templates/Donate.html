@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Charity Connect</title>
+	<link rel="stylesheet" href="footer.css">
+	<link rel="stylesheet" href="log.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5ece9;
+           
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+		
+		
+		 .headerheader{
+		    background-color: white;
+		    width: 100%;
+		    height: 60px;
+		    position:sticky;
+		  top: 0;
+		  left: 0;
+		  right: 0;
+		  z-index: 1000;
+		  /* background-color: var(--white); */
+		  display: flex;
+		  padding-top: 0rem;
+		  padding-bottom: 0rem;
+		  box-shadow: var(--box-shadow);
+		  align-items: center;
+		  justify-content: space-between;
+		  margin-top: -25px;
+		  border-radius: 5px;
+		}
+
+
+
+		.imglogo{
+		    width: 60px;
+		    height: 60px;
+		    border-radius: 50px;
+		    margin-left: 15px;
+		    margin-top: 8px;
+		}
+
+
+
+
+		.navbar{
+		   display: flex;
+		   justify-content: center;
+		   align-items: center;
+		   /* background-color: #333; */
+		   /* padding: 1rem; */
+		   width: 100%;
+		}
+
+
+
+
+		.div1{
+		    display: flex;
+		    list-style: none;
+		    
+
+		}
+
+
+
+
+		.subdiv1{
+		    justify-content: space-between;
+		   
+		   
+		}
+
+
+		.anchor{
+		    text-decoration: none;
+		   margin-left: 30px;
+		   color: black;
+		   /* background-color: green; */
+		   width: 90%;
+		   padding: 10px ;
+		   font-size: 16px;
+		   
+		}
+
+		.div1 .subdiv1 .anchor:hover{
+		    background-color: #1ea159;
+		    color: white; /* Change this to your desired text color on hover */
+		    border-radius: 10px;
+		   
+
+		}
+		    
+		
+		
+		
+		
+		
+        .signup-container {
+            background: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 90%;
+            max-width: 700px;
+            padding: 20px;
+            text-align: center;
+            background-color: #E0F2F7;
+			margin-left: auto;
+			margin-right: auto;
+			margin-top: 70px;
+        }
+        .signup-container h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .signup-container p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        .input-field {
+            width: 300px;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .input-field2 {
+            width: 624px;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .signup-button {
+            background-color: #333;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .signup-button:hover {
+            background-color: #555;
+        }
+        .footer-text {
+            font-size: 12px;
+            color: #777;
+            margin-top: 15px;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+
+        .charity{
+            margin-right: 200px;
+           margin-bottom: 1000px;
+           font-family: 'Courier New', Courier, monospace;
+        }
+
+        .para1{
+            
+            margin-right: 220px;
+        }
+
+        /* .float-container{
+            border: 3px solid #fff;
+            padding: 20px;
+        } */
+
+        .float-child{
+            float: left;
+          
+            display: inline;
+        }
+
+        .para1{
+            font-family: 'Courier New', Courier, monospace;
+            padding-left: 11.5px;
+        }
+
+       
+
+        .para2{
+            font-family: 'Courier New', Courier, monospace;
+            display:contents;
+            margin-bottom: 30px;
+          }
+          
+
+
+       
+
+    </style>
+</head>
+<body>
+	
+	
+	<section class="headerheader">
+
+	      <div class="mainlogo">
+	          <img class="imglogo" src="/images/mainlogocharity.webp">
+	      </div>
+
+
+		<nav class="navbar">
+		       <div class="navbar1">
+		           <ul class="div1">
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/}">Home</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor"  th:href="@{/aboutus}">About us</a>
+		               </li>
+					   
+					   
+					   <li class="subdiv1">
+					   <a class="anchor" aria-current="page" id="loginBtn" th:href="@{/charitylogin}" >Login</a>
+					   			                  </li>
+
+					   			                 <li class="subdiv1">
+					   			                    <a class="anchor"  id="registerBtn" th:href="@{/charitysign}" >Sign Up</a>
+					   			                </li>
+
+					   
+					   
+					   
+					   
+					   
+					   
+					   
+		              
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/Give Help}">Give Help</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/GET help}">Get Help</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/post}">Post Archive</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/Instant Connect}">Instant Connect </a>
+		               </li>
+
+		           </ul>
+		       </div>
+		   </nav>
+
+
+
+	  </section>
+	
+	
+	
+	
+	
+	
+	
+	
+    <div class="signup-container">
+
+        <!-- <div class="float-container">
+            <div class="float-child" style="width: 400px;">
+        <h1 class="charity">Join Charity Connect</h1>
+       
+    </div>
+
+    
+
+
+  
+    </div> -->
+        <form>
+            <input type="text" class="input-field" placeholder="Name" required>
+            <input type="text" class="input-field" placeholder="Last Name" required><br>
+            <input type="email" class="input-field" placeholder="Email" required>
+            <input type="number" class="input-field" placeholder="Phone Number" required><br>
+
+            <input type="text" class="input-field2" placeholder="Street Address" required><br>
+
+            <input type="text" class="input-field" placeholder="City" required>
+            <input type="text" class="input-field" placeholder=" State" required><br>
+            <input type="number" class="input-field" placeholder="Pin Code" required>
+
+            <input type="text" class="input-field" placeholder=" Country" required><br>
+
+            
+            <select class="input-field" style="width: 320px;" >
+                <optgroup label="Donation type">
+                <option value="volvo">Food</option>
+                <option value="saab">Amount</option>
+                <option value="opel">Clothes</option>
+                <option value="audi">Other</option>
+            </optgroup>
+              </select>
+
+
+              <select class="input-field" style="width: 320px;">
+                <optgroup label="Donation Amount">
+                <option value="volvo">10</option>
+                <option value="saab">100</option>
+                <option value="opel">1000</option>
+                <option value="audi">10,000</option>
+            </optgroup>
+              </select><br>
+
+           <textarea class="input-field2" placeholder="Any Queries" style="width: 624;">
+             
+           </textarea>
+            <button type="submit" class="signup-button">Send</button>
+        </form>
+        <p class="footer-text">By Sending up, you agree to our terms and conditions.</p>
+    </div>
+	
+	
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+
+	<section class="footer" style="margin-top: 500px;">
+	    <div class="footer-row">
+	      <div class="footer-col">
+	        <h4>Info</h4>
+	        <ul class="links">
+	          <li><a href="38.Airpods slider website/index.html">About Us</a></li>
+	          <li><a href="login.html">Registration</a></li>
+	          <li><a href="Give Help.html">Give Help</a></li>
+	          <li><a href="GET help.html">Get Help</a></li>
+	          <li><a href="post.html">Post Archive</a></li>
+	          <li><a href="Instant Connect.html">Instant Connect</a></li>
+	        </ul>
+	      </div>
+
+	      <div class="footer-col">
+	        <h4>Explore</h4>
+	        <ul class="links">
+	          <li><a href="#">Free Designs</a></li>
+	          <li><a href="#">Latest Designs</a></li>
+	          <li><a href="#">Themes</a></li>
+	          <li><a href="#">Popular Designs</a></li>
+	          <li><a href="#">Art Skills</a></li>
+	          <li><a href="#">New Uploads</a></li>
+	        </ul>
+	      </div>
+
+	      <div class="footer-col">
+	        <h4>Legal</h4>
+	        <ul class="links">
+	          <li><a href="#">Customer Agreement</a></li>
+	          <li><a href="#">Privacy Policy</a></li>
+	          <li><a href="#">GDPR</a></li>
+	          <li><a href="#">Security</a></li>
+	          <li><a href="#">Testimonials</a></li>
+	          <li><a href="#">Media Kit</a></li>
+	        </ul>
+	      </div>
+
+	      <div class="footer-col">
+	        <h4>Newsletter</h4>
+	        <p>
+	          Subscribe to our newsletter for a weekly dose
+	          of news, updates, helpful tips, and
+	          make Strong Connection with our group.
+	        </p>
+	        <form action="#">
+	          <input type="text" placeholder="Your email" required>
+	          <button type="submit">SUBSCRIBE</button>
+	        </form>
+	        <div class="icons">
+	          <i class="fa-brands fa-facebook-f"></i>
+	          <i class="fa-brands fa-twitter"></i>
+	          <i class="fa-brands fa-linkedin"></i>
+	          <i class="fa-brands fa-github"></i>
+	        </div>
+	      </div>
+	    </div>
+	  </section> 
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+</body>
+
+
+
+
+
+<script>
+  // Get the modals
+var loginModal = document.getElementById("loginModal");
+var registerModal = document.getElementById("registerModal");
+
+// Get the buttons that open the modals
+var loginBtn = document.getElementById("loginBtn");
+var registerBtn = document.getElementById("registerBtn");
+var openRegisterModal = document.getElementById("openRegisterModal");
+var openLoginModal = document.getElementById("openLoginModal");
+
+// Get the <span> elements that close the modals
+var closeLogin = document.getElementById("closeRegister");
+var closeRegister = document.getElementById("closeLogin");
+
+// Open Login Modal
+loginBtn.onclick = function() {
+loginModal.style.display = "block";
+}
+
+// Open Register Modal
+registerBtn.onclick = function() {
+registerModal.style.display = "block";
+}
+
+// Open Register Modal from Login Modal
+openRegisterModal.onclick = function() {
+loginModal.style.display = "none";
+registerModal.style.display = "block";
+}
+
+// Open Login Modal from Register Modal
+openLoginModal.onclick = function() {
+registerModal.style.display = "none";
+loginModal.style.display = "block";
+}
+
+// Close Login Modal
+closeLogin.onclick = function() {
+loginModal.style.display = "none";
+}
+
+// Close Register Modal
+closeRegister.onclick = function() {
+registerModal.style.display = "none";
+}
+
+// Close the modal if the user clicks outside the modal
+window.onclick = function(event) {
+if (event.target == loginModal) {
+  loginModal.style.display = "none";
+} else if (event.target == registerModal) {
+  registerModal.style.display = "none";
+}
+}
+
+</script>
+</html>

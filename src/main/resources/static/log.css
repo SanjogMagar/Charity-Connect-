@@ -1,0 +1,134 @@
+
+
+
+
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    /* background: hsl(218deg 50% 91%); */
+    overflow: auto;
+    padding-top: 60px;
+    margin-top: 50px;
+  }
+  
+  .modal-content {
+    background: hsl(218deg 50% 91%);
+    /* color: hsl(218deg 50% 91%); */
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+  }
+  
+  h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .input-group {
+    margin-bottom: 20px;
+    text-align: left;
+  }
+  
+  .input-group label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #666;
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  .input-group input {
+    width: 100%;
+    
+    padding: 12px;
+    border: 3px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #333;
+  }
+  
+  .input-group input:focus {
+    outline: none;
+    border-color: #0056b3;
+  }
+  
+  .btn {
+
+    width: 100%;
+    padding: 12px;
+    /* background: hsl(218deg 50% 91%); */
+    color: black;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .btn:hover {
+    background: #2C3E50;
+}
+  
+  .signup-link, .login-link {
+    margin-top: 20px;
+  }
+  
+  .signup-link p, .login-link p {
+    font-size: 14px;
+  }
+  
+  .signup-link a, .login-link a {
+    color: #0056b3;
+    text-decoration: none;
+  }
+  
+  .signup-link a:hover, .login-link a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Close button */
+  .close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+  }
+  
+  .close:hover {
+    color: #0056b3;
+  }
+
+
+  .loginimg{
+    border-radius: 50%;
+    width: 90px;
+    height:90px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  #toggle-password {
+      background: none;
+      border: none;
+      font-size: 20px;
+      cursor: pointer;
+  }
+
+  label{
+	margin-top: -2px;
+	
+  }
+ 
+ 

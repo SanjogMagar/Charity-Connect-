@@ -1,0 +1,108 @@
+@import url("https://pro.fontawesome.com/releases/v6.0.0-beta1/css/all.css");
+@import url("https://fonts.googleapis.com/css2?family=Exo+2:wght@300;500;700&display=swap");
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    --color: rgba(30, 30, 30);
+    --bgColor: rgba(166, 234, 148, 0.7);
+    min-height: 100vh;
+    display: grid;
+    align-content: center;
+    gap: 2rem;
+    padding: 2rem;
+    font-family: "Exo 2", sans-serif;
+    color: var(--color);
+    background: var(--bgColor);
+}
+
+h1 {
+    text-align: center;
+}
+
+.ullll {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    list-style: none;
+    flex-wrap: nowrap;
+}
+
+.liii:nth-child(6n + 1) {
+    --accent-color: #b8df4e;
+}
+li:nth-child(6n + 2) {
+    --accent-color: #4cbccb;
+}
+.liii:nth-child(6n + 3) {
+    --accent-color: #7197d3;
+}
+.liii:nth-child(6n + 4) {
+    --accent-color: #ae78cb;
+}
+.liii:nth-child(6n + 5) {
+    --accent-color: #7dc7a4;
+}
+.liii:nth-child(6n + 6) {
+    --accent-color: #f078c2;
+}
+
+.ullll .liii {
+    width: 14rem; /* Smaller width for smaller circles */
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-left: 1.5rem; /* Reduced padding */
+    position: relative;
+    font-size: 0.8rem; /* Smaller font size for text */
+}
+
+.ullll .liii::before,
+.ullll .liii::after {
+    inset: 0;
+    position: absolute;
+    border-radius: 50%;
+    border: 1rem solid var(--bgColor); /* Reduced border size */
+    line-height: 1.1;
+}
+
+.ullll .liii::before {
+    content: "";
+    color: var(--accent-color);
+    font-size: 6rem; /* Step number size */
+    font-weight: 700;
+}
+
+.ullll .liii::after {
+    content: "";
+    filter: drop-shadow(-0.25rem 0.25rem 0.0675rem rgba(0, 0, 0, 0.75)) blur(5px);
+}
+
+.ullll .liii .icon {
+    font-size: 1.5rem; /* Smaller icon size */
+    color: var(--accent-color);
+    margin-right: 30px;
+}
+.descr{
+    margin-top: 10px;
+    margin-left: -10px;
+   text-decoration: underline;
+   text-underline-offset: 4px;
+   text-decoration-thickness: 1.5px ;
+   font-size: 15.5px;
+   font-weight:bold;
+  
+}
+
+.title{
+    margin-right: 30px;
+}

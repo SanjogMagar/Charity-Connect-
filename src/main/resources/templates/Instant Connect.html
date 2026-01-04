@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="footer.css">
+	<link rel="stylesheet" href="log.css">
+    <title>Charity Connect - Instant Connect</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+
+
+        
+        .headerheader{
+    background-color: white;
+    width: 100%;
+    height: 60px;
+    position:sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  /* background-color: var(--white); */
+  display: flex;
+  padding-top: 0rem;
+  padding-bottom: 0rem;
+  box-shadow: var(--box-shadow);
+  align-items: center;
+  justify-content: space-between;
+  margin-top: -25px;
+  border-radius: 5px;
+}
+
+
+
+.imglogo{
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    margin-left: 15px;
+    margin-top: 8px;
+}
+
+
+
+
+.navbar{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   /* background-color: #333; */
+   /* padding: 1rem; */
+   width: 100%;
+}
+
+
+
+
+.div1{
+    display: flex;
+    list-style: none;
+    
+
+}
+
+
+
+
+.subdiv1{
+    justify-content: space-between;
+   
+   
+}
+
+
+.anchor{
+    text-decoration: none;
+   margin-left: 30px;
+   color: black;
+   /* background-color: green; */
+   width: 90%;
+   padding: 10px ;
+   font-size: 16px;
+   
+}
+
+.div1 .subdiv1 .anchor:hover{
+    background-color: #1ea159;
+    color: white; /* Change this to your desired text color on hover */
+    border-radius: 10px;
+   
+
+}
+    
+
+
+
+
+        header {
+            background-image: url(FAV1.jpg);
+            background-color: #0066cc;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            margin-top: 30px;
+        }
+        .container {
+            padding: 20px;
+            max-width: 600px;
+            margin: auto;
+            background-color: #E0F2F7;
+            margin-top: 40px;
+            
+        }
+
+
+
+
+        .cards{
+            display: flex;
+            margin-top: 20px;
+            
+        }
+
+
+
+        .card1{
+
+            background: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+            margin-left: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            width: 400px;
+            margin-left:auto;
+            margin-right: auto;
+            text-align: center;
+
+        }
+
+
+        .card {
+            background: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+            margin-left: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            
+        }
+
+
+        .btn1{
+            display: inline-block;
+            background: #602f03;
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-top: 10px;
+            width: 500px;
+            margin-left: 10px;
+           
+        }
+
+        .btn1:hover {
+            background: #155e35;
+           
+            
+        }
+        .btn {
+            display: inline-block;
+            background: #602f03;
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-top: 10px;
+            width: 300px;
+        }
+        .btn:hover {
+            background: #155e35;
+        }
+
+       
+        .form-group {
+            margin-bottom: 15px;
+            
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* input[type="text"], input[type="email"], input[type="password"] {
+            width: 750px;
+            padding: 8px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        } */
+
+        .input{
+            width: 700px;
+            padding: 8px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+       
+    </style>
+</head>
+<body>
+
+
+
+
+
+
+    <section class="headerheader">
+
+        <div class="mainlogo">
+            <img class="imglogo" src="/images/mainlogocharity.webp">
+        </div>
+
+
+		<nav class="navbar">
+		       <div class="navbar1">
+		           <ul class="div1">
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/}">Home</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor"  th:href="@{/aboutus}">About us</a>
+		               </li>
+					   
+					   
+					   <li class="subdiv1">
+					   				   <a class="anchor" aria-current="page" id="loginBtn" th:href="@{/charitylogin}">Login</a>
+					   				   			                  </li>
+
+					   				   			                 <li class="subdiv1">
+					   				   			                    <a class="anchor"  id="registerBtn" th:href="@{/charitysign}">Sign Up</a>
+					   				   			                </li>
+					   
+					   
+		              
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/Give Help}">Give Help</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/GET help}">Get Help</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/post}">Post Archive</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/Instant Connect}">Instant Connect </a>
+		               </li>
+
+		           </ul>
+		       </div>
+		   </nav>
+
+
+    </section>
+      
+
+
+
+
+
+
+
+
+
+
+    <header>
+        <h1>Charity Connect - Instant Connect</h1>
+    </header>
+    <div class="container">
+        <div class="card">
+            <h2>Sign Up / Log In</h2>
+            <form >
+                <div class="form-group">
+
+                    
+                    <label for="email">Email</label>
+                   
+                    <input type="email" id="email" name="email" placeholder="Enter your email" style="width: 510px;" class="input">
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" style="width: 510px;" class="input">
+                </div>
+                <div class="form-group">
+                    <label for="password">Confirm Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" style="width: 510px;"class="input">
+                </div>
+                <button type="submit" class="btn1">Sign In</button>
+            </form>
+        </div>
+
+   
+    </div>
+
+
+    <div class="cards" style="  background-color: #E0F2F7;">  
+          
+        <div class="card1" >
+            <h2>Matching Opportunities</h2>
+            <p>Discover charity events and causes that align with your interests and skills.</p>
+            <a th:href="@{/opporu}"  class="btn">Find Opportunities</a>
+        </div>
+    
+        <div class="card1">
+            <h2>Contact Us Instantly</h2>
+            <p>Need to reach out? Get in touch with us now.</p>
+            <a  th:href="@{/Contact}"  href="contact-us-page-design-in-html-code/index.html" class="btn" style="margin-top: 30px;">Contact Now</a>
+        </div>
+        <div class="card1">
+            <h2>Quick Donation</h2>
+            <p>Support causes quickly and securely.</p>
+            <a th:href="@{/Donate}" class="btn" style="margin-top: 30px;">Donate Now</a>
+        </div>
+        </div>
+
+
+
+        
+    <section class="footer" style="margin-top: 900px;">
+        <div class="footer-row">
+          <div class="footer-col">
+            <h4>Info</h4>
+            <ul class="links">
+              <li><a href="38.Airpods slider website/index.html">About Us</a></li>
+              <li><a href="login.html">Registration</a></li>
+              <li><a href="Give Help.html">Give Help</a></li>
+              <li><a href="GET help.html">Get Help</a></li>
+              <li><a href="post.html">Post Archive</a></li>
+              <li><a href="Instant Connect.html">Instant Connect</a></li>
+            </ul>
+          </div>
+  
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <ul class="links">
+              <li><a href="#">Free Designs</a></li>
+              <li><a href="#">Latest Designs</a></li>
+              <li><a href="#">Themes</a></li>
+              <li><a href="#">Popular Designs</a></li>
+              <li><a href="#">Art Skills</a></li>
+              <li><a href="#">New Uploads</a></li>
+            </ul>
+          </div>
+  
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <ul class="links">
+              <li><a href="#">Customer Agreement</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">GDPR</a></li>
+              <li><a href="#">Security</a></li>
+              <li><a href="#">Testimonials</a></li>
+              <li><a href="#">Media Kit</a></li>
+            </ul>
+          </div>
+  
+          <div class="footer-col">
+            <h4>Newsletter</h4>
+            <p>
+              Subscribe to our newsletter for a weekly dose
+              of news, updates, helpful tips, and
+              make Strong Connection with our group.
+            </p>
+            <form action="#">
+              <input type="text" placeholder="Your email" required>
+              <button type="submit">SUBSCRIBE</button>
+            </form>
+            <div class="icons">
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-twitter"></i>
+              <i class="fa-brands fa-linkedin"></i>
+              <i class="fa-brands fa-github"></i>
+            </div>
+          </div>
+        </div>
+      </section> 
+</body>
+
+
+<script>
+  // Get the modals
+var loginModal = document.getElementById("loginModal");
+var registerModal = document.getElementById("registerModal");
+
+// Get the buttons that open the modals
+var loginBtn = document.getElementById("loginBtn");
+var registerBtn = document.getElementById("registerBtn");
+var openRegisterModal = document.getElementById("openRegisterModal");
+var openLoginModal = document.getElementById("openLoginModal");
+
+// Get the <span> elements that close the modals
+var closeLogin = document.getElementById("closeRegister");
+var closeRegister = document.getElementById("closeLogin");
+
+// Open Login Modal
+loginBtn.onclick = function() {
+loginModal.style.display = "block";
+}
+
+// Open Register Modal
+registerBtn.onclick = function() {
+registerModal.style.display = "block";
+}
+
+// Open Register Modal from Login Modal
+openRegisterModal.onclick = function() {
+loginModal.style.display = "none";
+registerModal.style.display = "block";
+}
+
+// Open Login Modal from Register Modal
+openLoginModal.onclick = function() {
+registerModal.style.display = "none";
+loginModal.style.display = "block";
+}
+
+// Close Login Modal
+closeLogin.onclick = function() {
+loginModal.style.display = "none";
+}
+
+// Close Register Modal
+closeRegister.onclick = function() {
+registerModal.style.display = "none";
+}
+
+// Close the modal if the user clicks outside the modal
+window.onclick = function(event) {
+if (event.target == loginModal) {
+  loginModal.style.display = "none";
+} else if (event.target == registerModal) {
+  registerModal.style.display = "none";
+}
+}
+
+</script>
+</html>

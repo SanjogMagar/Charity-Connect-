@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="footer.css">
+	<link rel="stylesheet" href="log.css">
+    <title>Post Archive - Charity Connect</title>
+   <style>
+    /* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+
+
+        
+.headerheader{
+    background-color: white;
+    width: 100%;
+    height: 60px;
+    position:sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  /* background-color: var(--white); */
+  display: flex;
+  padding-top: 0rem;
+  padding-bottom: 0rem;
+  box-shadow: var(--box-shadow);
+  align-items: center;
+  justify-content: space-between;
+  margin-top: -25px;
+  border-radius: 5px;
+}
+
+
+
+.imglogo{
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    margin-left: 15px;
+    margin-top: 8px;
+}
+
+
+
+
+.navbar{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   /* background-color: #333; */
+   /* padding: 1rem; */
+   width: 100%;
+}
+
+
+
+
+.div1{
+    display: flex;
+    list-style: none;
+    
+
+}
+
+
+
+
+
+.subdiv1{
+    justify-content: space-between;
+   
+   
+}
+
+
+.anchor{
+    text-decoration: none;
+   margin-left: 30px;
+   color: black;
+   /* background-color: green; */
+   width: 90%;
+   padding: 10px ;
+   font-size: 16px;
+   
+}
+
+.div1 .subdiv1 .anchor:hover{
+    background-color: #1ea159;
+    color: white; /* Change this to your desired text color on hover */
+    border-radius: 10px;
+   
+
+}
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Header Styling */
+header {
+    background-color: #2d2d2d;
+    color: #fff;
+    padding: 20px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav ul {
+    list-style-type: none;
+    display: flex;
+}
+
+header nav ul li {
+    margin: 0 10px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Post Archive Section */
+.post-archive {
+    padding: 40px 0;
+    /* background-color: #fff; */
+}
+
+.post-archive h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.search-filter {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.search-filter input,
+.search-filter select {
+    padding: 10px;
+    font-size: 1em;
+    width: 250px;
+    margin: 0 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.search-filter input {
+    width: 60%;
+}
+
+.post-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.post {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.post h3 {
+    font-size: 1.6em;
+    margin-bottom: 10px;
+}
+
+.post p {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+}
+
+.read-more {
+    text-decoration: none;
+    color: #0066cc;
+    font-weight: bold;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+.pagination {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.pagination a {
+    padding: 10px 20px;
+    margin: 0 5px;
+    text-decoration: none;
+    background-color: #0066cc;
+    color: #fff;
+    border-radius: 5px;
+}
+
+.pagination a:hover {
+    background-color: #0055a0;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #2d2d2d;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+   </style>
+</head>
+
+<script>
+  // Get the modals
+var loginModal = document.getElementById("loginModal");
+var registerModal = document.getElementById("registerModal");
+
+// Get the buttons that open the modals
+var loginBtn = document.getElementById("loginBtn");
+var registerBtn = document.getElementById("registerBtn");
+var openRegisterModal = document.getElementById("openRegisterModal");
+var openLoginModal = document.getElementById("openLoginModal");
+
+// Get the <span> elements that close the modals
+var closeLogin = document.getElementById("closeRegister");
+var closeRegister = document.getElementById("closeLogin");
+
+// Open Login Modal
+loginBtn.onclick = function() {
+loginModal.style.display = "block";
+}
+
+// Open Register Modal
+registerBtn.onclick = function() {
+registerModal.style.display = "block";
+}
+
+// Open Register Modal from Login Modal
+openRegisterModal.onclick = function() {
+loginModal.style.display = "none";
+registerModal.style.display = "block";
+}
+
+// Open Login Modal from Register Modal
+openLoginModal.onclick = function() {
+registerModal.style.display = "none";
+loginModal.style.display = "block";
+}
+
+// Close Login Modal
+closeLogin.onclick = function() {
+loginModal.style.display = "none";
+}
+
+// Close Register Modal
+closeRegister.onclick = function() {
+registerModal.style.display = "none";
+}
+
+// Close the modal if the user clicks outside the modal
+window.onclick = function(event) {
+if (event.target == loginModal) {
+  loginModal.style.display = "none";
+} else if (event.target == registerModal) {
+  registerModal.style.display = "none";
+}
+}
+
+</script>
+<body>
+
+    <!-- Header Section
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Charity Connect</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Us</a></li>
+                    <li><a href="/blog">Blog</a></li>
+                    <li><a href="/donate">Donate</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header> -->
+
+
+
+	<div id="loginModal" class="modal">
+		     <div class="modal-content" style="background-color: hsl(218deg 50% 91%);">
+		       
+		       <span class="close" id="closeLogin">&times;</span>
+
+		       <img class="loginimg"  src="/images/mainlogocharity.webp"   >
+		       <form id="loginForm">
+		         <div class="input-group">
+		           <i class="fa-solid fa-user" id="ion_icon" > </i >
+		           <label for="loginUsername" class="labelname" style="margin-left: 5px;"> Username</label>
+		           
+		          </i>  <input  type="text" id="loginUsername" name="username"   placeholder=" Enter your username" required>
+		         </div>
+		         <div class="input-group">
+		           <i class="fa-solid fa-unlock"></i>
+		           <label for="loginPassword" style="margin-left: 5px;">Password</label>
+		           <input type="password" id="loginPassword" name="password" placeholder="Enter your password" required>
+		         </div>
+		         <button type="submit" class="btn" style="color: white; background-color:  #5181b0;;">Login</button>
+		         <div class="signup-link">
+		           <p>Don't have an account? <a href="#" id="openRegisterModal">Sign up</a></p>
+		         </div>
+		       </form>
+		     </div>
+		   </div>
+	  
+	  
+		   <!-- Register Modal -->
+		     <div id="registerModal" class="modal">
+		       <div class="modal-content" style="background-color: hsl(218deg 50% 91%);">
+		         <span class="close" id="closeRegister">&times;</span>
+		         <img class="loginimg" src="/images/mainlogocharity.webp" >
+		         <form id="registerForm">
+		           <div class="input-group">
+		             <label for="registerUsername">Username</label>
+		             <input type="text" id="registerUsername" name="username" placeholder="Enter your username" required>
+		           </div>
+		           <div class="input-group">
+		             <label for="registerPassword">Password</label>
+		             <input type="password" id="registerPassword" name="password" placeholder="Enter your password" required>
+		           </div>
+		           <div class="input-group">
+		             <label for="confirmPassword">Confirm Password</label>
+		             <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password" required>
+		           </div>
+		           <button type="submit" class="btn" style="color: white; background-color:  #5181b0;;">Register</button>
+		           <div class="login-link">
+		             <p>Already have an account? <a href="#" id="openLoginModal">Login</a></p>
+		           </div>
+		         </form>
+		       </div>
+		     </div>
+	      
+
+
+
+
+
+    <section class="headerheader">
+
+        <div class="mainlogo">
+            <img class="imglogo" src="/images/mainlogocharity.webp">
+        </div>
+
+
+		<nav class="navbar">
+		       <div class="navbar1">
+		           <ul class="div1">
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/}">Home</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor"  th:href="@{/aboutus}">About us</a>
+		               </li>
+					   
+					   <li class="subdiv1">
+					   				   <a class="anchor" aria-current="page" id="loginBtn" th:href="@{/charitylogin}">Login</a>
+					   				   			                  </li>
+
+					   				   			                 <li class="subdiv1">
+					   				   			                    <a class="anchor"  id="registerBtn"  th:href="@{/charitysign}" >Sign Up</a>
+					   				   			                </li>
+		             
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/Give Help}">Give Help</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/GET help}">Get Help</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/post}">Post Archive</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/Instant Connect}">Instant Connect </a>
+		               </li>
+
+		           </ul>
+		       </div>
+		   </nav>
+
+
+
+    </section>
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Post Archive Section -->
+    <section class="post-archive">
+        <div class="container">
+            <h2>Post Archive</h2>
+
+            <!-- Search and Filter Section -->
+            <div class="search-filter">
+                <input type="text" id="search-posts" placeholder="Search Posts..." onkeyup="searchPosts()">
+                <select id="category-filter" onchange="filterByCategory()">
+                    <option value="">Filter by Category</option>
+                    <option value="news">News</option>
+                    <option value="events">Events</option>
+                    <option value="fundraising">Fundraising</option>
+                </select>
+            </div>
+
+            <!-- Post List -->
+            <div class="post-list">
+                <!-- PHP Loop for Posts Goes Here -->
+                <div class="post">
+                    <h3><a href="#">Post Title 1</a></h3>
+                    <p><strong>Published:</strong> January 1, 2024</p>
+                    <p>This is a brief excerpt from the post. This part gives a quick summary...</p>
+                    <a href="#" class="read-more">Read more</a>
+                </div>
+
+                <div class="post">
+                    <h3><a href="#">Post Title 2</a></h3>
+                    <p><strong>Published:</strong> February 1, 2024</p>
+                    <p>This is a brief excerpt from another post. Another summary here...</p>
+                    <a href="#" class="read-more">Read more</a>
+                </div>
+                
+                <div class="post">
+                    <h3><a href="#">Post Title 2</a></h3>
+                    <p><strong>Published:</strong> February 1, 2024</p>
+                    <p>This is a brief excerpt from another post. Another summary here...</p>
+                    <a href="#" class="read-more">Read more</a>
+                </div>
+
+                <div class="post">
+                    <h3><a href="#">Post Title 2</a></h3>
+                    <p><strong>Published:</strong> February 1, 2024</p>
+                    <p>This is a brief excerpt from another post. Another summary here...</p>
+                    <a href="#" class="read-more">Read more</a>
+                </div>
+
+                <div class="post">
+                    <h3><a href="#">Post Title 2</a></h3>
+                    <p><strong>Published:</strong> February 1, 2024</p>
+                    <p>This is a brief excerpt from another post. Another summary here...</p>
+                    <a href="#" class="read-more">Read more</a>
+                </div>
+
+                <div class="post">
+                    <h3><a href="#">Post Title 2</a></h3>
+                    <p><strong>Published:</strong> February 1, 2024</p>
+                    <p>This is a brief excerpt from another post. Another summary here...</p>
+                    <a href="#" class="read-more">Read more</a>
+                </div>
+
+                <div class="post">
+                    <h3><a href="#">Post Title 2</a></h3>
+                    <p><strong>Published:</strong> February 1, 2024</p>
+                    <p>This is a brief excerpt from another post. Another summary here...</p>
+                    <a href="#" class="read-more">Read more</a>
+                </div>
+
+                <div class="post">
+                    <h3><a href="#">Post Title 2</a></h3>
+                    <p><strong>Published:</strong> February 1, 2024</p>
+                    <p>This is a brief excerpt from another post. Another summary here...</p>
+                    <a href="#" class="read-more">Read more</a>
+                </div>
+                <div class="post">
+                    <h3><a href="#">Post Title 2</a></h3>
+                    <p><strong>Published:</strong> February 1, 2024</p>
+                    <p>This is a brief excerpt from another post. Another summary here...</p>
+                    <a href="#" class="read-more">Read more</a>
+                </div>
+
+                <div class="post">
+                    <h3><a href="#">Post Title 2</a></h3>
+                    <p><strong>Published:</strong> February 1, 2024</p>
+                    <p>This is a brief excerpt from another post. Another summary here...</p>
+                    <a href="#" class="read-more">Read more</a>
+                </div>
+
+                <div class="post">
+                    <h3><a href="#">Post Title 2</a></h3>
+                    <p><strong>Published:</strong> February 1, 2024</p>
+                    <p>This is a brief excerpt from another post. Another summary here...</p>
+                    <a href="#" class="read-more">Read more</a>
+                </div>
+
+                <div class="post">
+                    <h3><a href="#">Post Title 2</a></h3>
+                    <p><strong>Published:</strong> February 1, 2024</p>
+                    <p>This is a brief excerpt from another post. Another summary here...</p>
+                    <a href="#" class="read-more">Read more</a>
+                </div>
+                <!-- Repeat for other posts -->
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <a href="#">Previous</a>
+                <a href="#">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next</a>
+            </div>
+        </div>
+    </section>
+
+
+	
+
+
+
+
+    
+    <section class="footer" style="margin-top: 1200px;">
+        <div class="footer-row">
+          <div class="footer-col">
+            <h4>Info</h4>
+            <ul class="links">
+              <li><a href="38.Airpods slider website/index.html">About Us</a></li>
+              <li><a href="login.html">Registration</a></li>
+              <li><a href="Give Help.html">Give Help</a></li>
+              <li><a href="GET help.html">Get Help</a></li>
+              <li><a href="post.html">Post Archive</a></li>
+              <li><a href="Instant Connect.html">Instant Connect</a></li>
+            </ul>
+          </div>
+  
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <ul class="links">
+              <li><a href="#">Free Designs</a></li>
+              <li><a href="#">Latest Designs</a></li>
+              <li><a href="#">Themes</a></li>
+              <li><a href="#">Popular Designs</a></li>
+              <li><a href="#">Art Skills</a></li>
+              <li><a href="#">New Uploads</a></li>
+            </ul>
+          </div>
+  
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <ul class="links">
+              <li><a href="#">Customer Agreement</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">GDPR</a></li>
+              <li><a href="#">Security</a></li>
+              <li><a href="#">Testimonials</a></li>
+              <li><a href="#">Media Kit</a></li>
+            </ul>
+          </div>
+  
+          <div class="footer-col">
+            <h4>Newsletter</h4>
+            <p>
+              Subscribe to our newsletter for a weekly dose
+              of news, updates, helpful tips, and
+              make Strong Connection with our group.
+            </p>
+            <form action="#">
+              <input type="text" placeholder="Your email" required>
+              <button type="submit">SUBSCRIBE</button>
+            </form>
+            <div class="icons">
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-twitter"></i>
+              <i class="fa-brands fa-linkedin"></i>
+              <i class="fa-brands fa-github"></i>
+            </div>
+          </div>
+        </div>
+      </section> 
+
+    <!-- Footer Section -->
+    <!-- <footer style="margin-top: 450px;">
+        <div class="container">
+            <p>&copy; 2024 Charity Connect | All rights reserved.</p>
+        </div>
+    </footer> -->
+
+</body>
+
+<script>
+// Search functionality for the Post Archive page
+function searchPosts() {
+    const searchInput = document.getElementById('search-posts').value.toLowerCase();
+    const posts = document.querySelectorAll('.post');
+
+    posts.forEach(post => {
+        const title = post.querySelector('h3').textContent.toLowerCase();
+        const excerpt = post.querySelector('p').textContent.toLowerCase();
+
+        if (title.includes(searchInput) || excerpt.includes(searchInput)) {
+            post.style.display = 'block';
+        } else {
+            post.style.display = 'none';
+        }
+    });
+}
+
+// Filter by category
+function filterByCategory() {
+    const selectedCategory = document.getElementById('category-filter').value;
+    const posts = document.querySelectorAll('.post');
+
+    posts.forEach(post => {
+        const category = post.getAttribute('data-category'); // Assume each post has a category data attribute
+
+        if (selectedCategory === '' || category === selectedCategory) {
+            post.style.display = 'block';
+        } else {
+            post.style.display = 'none';
+        }
+    });
+}
+
+</script>
+
+
+
+<script>
+  // Get the modals
+var loginModal = document.getElementById("loginModal");
+var registerModal = document.getElementById("registerModal");
+
+// Get the buttons that open the modals
+var loginBtn = document.getElementById("loginBtn");
+var registerBtn = document.getElementById("registerBtn");
+var openRegisterModal = document.getElementById("openRegisterModal");
+var openLoginModal = document.getElementById("openLoginModal");
+
+// Get the <span> elements that close the modals
+var closeLogin = document.getElementById("closeRegister");
+var closeRegister = document.getElementById("closeLogin");
+
+// Open Login Modal
+loginBtn.onclick = function() {
+loginModal.style.display = "block";
+}
+
+// Open Register Modal
+registerBtn.onclick = function() {
+registerModal.style.display = "block";
+}
+
+// Open Register Modal from Login Modal
+openRegisterModal.onclick = function() {
+loginModal.style.display = "none";
+registerModal.style.display = "block";
+}
+
+// Open Login Modal from Register Modal
+openLoginModal.onclick = function() {
+registerModal.style.display = "none";
+loginModal.style.display = "block";
+}
+
+// Close Login Modal
+closeLogin.onclick = function() {
+loginModal.style.display = "none";
+}
+
+// Close Register Modal
+closeRegister.onclick = function() {
+registerModal.style.display = "none";
+}
+
+// Close the modal if the user clicks outside the modal
+window.onclick = function(event) {
+if (event.target == loginModal) {
+  loginModal.style.display = "none";
+} else if (event.target == registerModal) {
+  registerModal.style.display = "none";
+}
+}
+
+</script>
+</html>

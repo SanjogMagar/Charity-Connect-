@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="author" content="CodeHim">
+      <title> Responsive Contact Us Page Example </title>
+      <!-- Style CSS -->
+      <link rel="stylesheet" href="Contact1.css">
+	  <link rel="stylesheet" href="footer.css">
+      
+ <link rel="stylesheet" href="Contact.css">
+   </head>
+   
+   
+   
+   
+   
+   <body>
+	
+	
+	<section class="headerheader">
+
+	      <div class="mainlogo">
+	          <img class="imglogo" src="/images/mainlogocharity.webp">
+	      </div>
+
+
+		<nav class="navbar">
+		       <div class="navbar1">
+		           <ul class="div1">
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/}">Home</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor"  th:href="@{/aboutus}">About us</a>
+		               </li>
+					   
+					   
+					   <li class="subdiv1">
+					   <a class="anchor" aria-current="page" id="loginBtn" th:href="@{/charitylogin}">Login</a>
+					   			                  </li>
+
+					   			                 <li class="subdiv1">
+					   			                    <a class="anchor"  id="registerBtn" th:href="@{/charitysign}"   >Sign Up</a>
+					   			                </li>
+
+					   
+					   
+					   
+					   
+					   
+					   
+					   
+		              
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/Give Help}">Give Help</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/GET help}">Get Help</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/post}">Post Archive</a>
+		               </li>
+		               <li class="subdiv1">
+		                   <a class="anchor" th:href="@{/Instant Connect}">Instant Connect </a>
+		               </li>
+
+		           </ul>
+		       </div>
+		   </nav>
+
+
+
+	  </section>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+      <!-- <header class="cd__intro">
+         <h1> Responsive Contact Us Page Example </h1>
+         <p> Responsive Contact Us Page </p>
+         <div class="cd__action">
+            <a href="https://www.codehim.com/html5-css3/contact-us-page-design-in-html-code" title="Back to download and tutorial page" class="cd__btn back">Back to Tutorial</a>
+         </div>
+      </header> -->
+      <!--$%adsense%$-->
+      <main class="cd__main">
+         <!-- Start DEMO HTML (Use the following code into your project)-->
+         <section>
+    
+    <div class="section-header">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <p>Charity must become a fundamental state of mind and heart that guides us in all we do..</p>
+      </div>
+    </div>
+    
+    <div class="container">
+      <div class="row">
+        
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <i class="fas fa-home"></i>
+            </div>
+            
+            <div class="contact-info-content">
+				<i class="fa-solid fa-location-pin"></i>
+              <h4>Address</h4>
+              <p> Dr.Babasaheb Ambdekar Technological Univerisity Lonere <br/> Raiagd  Maharashtra , <br/>402103</p>
+            </div>
+          </div>
+          
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            
+            <div class="contact-info-content">
+              <h4>Phone</h4>
+              <p>+919356850884</p>
+            </div>
+          </div>
+          
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            
+            <div class="contact-info-content">
+              <h4>Email</h4>
+             <p>charityconnect@gmail.com</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-form">
+          <form th:action="@{/submitcontact}" th:object="${SanjogAAAA}"method="post" id="contact-form" >
+            <h2>Send Message</h2>
+            <div class="input-box">
+              <input type="text"  th:field="*{name}" required="true" name="">
+              <span>Full Name</span>
+            </div>
+            
+            <div class="input-box">
+              <input type="email"  th:field="*{email}" required="true" name="">
+              <span>Email</span>
+            </div>
+            
+            <div class="input-box">
+              <textarea required="true"  th:field="*{text}" name=""></textarea>
+              <span>Type your Message...</span>
+            </div>
+            
+            <div class="input-box">
+              <input type="submit" value="Send" name="">
+            </div>
+          </form>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+         <!-- END EDMO HTML (Happy Coding!)-->
+      </main>
+	  
+	  
+	  
+
+	  <section class="footer" style="margin-top: 800px;">
+	      <div class="footer-row">
+	        <div class="footer-col">
+	          <h4>Info</h4>
+	          <ul class="links">
+	            <li><a href="38.Airpods slider website/index.html">About Us</a></li>
+	            <li><a href="login.html">Registration</a></li>
+	            <li><a href="Give Help.html">Give Help</a></li>
+	            <li><a href="GET help.html">Get Help</a></li>
+	            <li><a href="post.html">Post Archive</a></li>
+	            <li><a href="Instant Connect.html">Instant Connect</a></li>
+	          </ul>
+	        </div>
+
+	        <div class="footer-col">
+	          <h4>Explore</h4>
+	          <ul class="links">
+	            <li><a href="#">Free Designs</a></li>
+	            <li><a href="#">Latest Designs</a></li>
+	            <li><a href="#">Themes</a></li>
+	            <li><a href="#">Popular Designs</a></li>
+	            <li><a href="#">Art Skills</a></li>
+	            <li><a href="#">New Uploads</a></li>
+	          </ul>
+	        </div>
+
+	        <div class="footer-col">
+	          <h4>Legal</h4>
+	          <ul class="links">
+	            <li><a href="#">Customer Agreement</a></li>
+	            <li><a href="#">Privacy Policy</a></li>
+	            <li><a href="#">GDPR</a></li>
+	            <li><a href="#">Security</a></li>
+	            <li><a href="#">Testimonials</a></li>
+	            <li><a href="#">Media Kit</a></li>
+	          </ul>
+	        </div>
+
+	        <div class="footer-col">
+	          <h4>Newsletter</h4>
+	          <p>
+	            Subscribe to our newsletter for a weekly dose
+	            of news, updates, helpful tips, and
+	            make Strong Connection with our group.
+	          </p>
+	          <form action="#">
+	            <input type="text" placeholder="Your email" required>
+	            <button type="submit">SUBSCRIBE</button>
+	          </form>
+	          <div class="icons">
+	            <i class="fa-brands fa-facebook-f"></i>
+	            <i class="fa-brands fa-twitter"></i>
+	            <i class="fa-brands fa-linkedin"></i>
+	            <i class="fa-brands fa-github"></i>
+	          </div>
+	        </div>
+	      </div>
+	    </section> 
+
+
+
+    
+   </body>
+</html>

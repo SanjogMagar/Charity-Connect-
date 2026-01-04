@@ -1,0 +1,141 @@
+
+
+.containerslider1 {
+  max-width: 1200px;
+  width: 95%;
+}
+
+.sliderwrapper {
+  position: relative;
+}
+
+.sliderwrapper .slidebutton {
+  position: absolute;
+  top: 50%;
+  outline: none;
+  border: none;
+  height: 50px;
+  width: 50px;
+  z-index: 5;
+  color: #fff;
+  display: flex;
+  cursor: pointer;
+  font-size: 2.2rem;
+  background: #000;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transform: translateY(-50%);
+  transition: background 0.3s ease;
+}
+
+.sliderwrapper .slidebutton:hover {
+  background: #404040;
+}
+
+.sliderwrapper .slidebutton #prevslide {
+  left: -25px;
+  display: none;
+}
+
+.sliderwrapper .slidebutton #nextslide {
+  right: -25px;
+}
+
+.sliderwrapper .imagelist {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 18px;
+  font-size: 0;
+  list-style: none;
+  margin-bottom: 30px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-behavior: smooth; /* Ensures smooth scrolling for image list */
+  transition: transform 0.3s ease; /* Smooth transition on scroll */
+}
+
+.sliderwrapper .imagelist::-webkitscrollbar {
+  display: none;
+}
+
+.sliderwrapper .imagelist .imageitem {
+  width: 325px;
+  height: 400px;
+  object-fit: cover;
+}
+
+.containerslider1 .sliderscrollbar {
+  height: 24px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.sliderscrollbar .scrollbartrack {
+  background: #ccc;
+  width: 100%;
+  height: 2px;
+  display: flex;
+  align-items: center;
+  border-radius: 4px;
+  position: relative;
+}
+
+.sliderscrollbar:hover .scrollbartrack {
+  height: 4px;
+}
+
+.sliderscrollbar .scrollbarthumb {
+  position: absolute;
+  background: #000;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  height: 100%;
+  cursor: grab;
+  border-radius: inherit;
+  transition: left 0.2s ease; /* Smooth transition for the thumb */
+}
+
+.sliderscrollbar .scrollbarthumb:active {
+  cursor: grabbing;
+  height: 8px;
+  top: -2px;
+}
+
+.sliderscrollbar .scrollbarthumb::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -10px;
+  bottom: -10px;
+}
+
+.containerslider01{
+  margin-left: 110px;
+ 
+}
+
+/* Styles for mobile and tablets */
+@media only screen and (max-width: 1023px) {
+  .sliderwrapper .slidebutton {
+    display: none !important;
+  }
+
+  .sliderwrapper .imagelist {
+    gap: 10px;
+    margin-bottom: 15px;
+    scroll-snap-type: x mandatory;
+  }
+
+  .sliderwrapper .imagelist .imageitem {
+    width: 280px;
+    height: 380px;
+  }
+
+  .sliderscrollbar .scrollbarthumb {
+    width: 20%;
+  }
+}
